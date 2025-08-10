@@ -1,12 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <link rel="stylesheet" href="../src/output.css">
-      <title>Shortly Website </title>
-</head>
-<body>
-      
-</body>
+      <head>
+            <meta charset="UTF-8">
+            <meta name="viewport"
+                  content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="../src/output.css">
+            <title>Shortly Website </title>
+      </head>
+      <body>
+            <!-- Nav Container -->
+            <nav class="container mx-auto p-6 relative">
+                  <div class="flex justify-between items-center">
+                        <!-- logo -->
+                        <div>
+                              <img src="images/logo.svg">
+                        </div>
+                        <!-- menu btn -->
+                         <button type="button" class="menu md:hidden">
+                              <span class="line line-top"></span>
+                              <span class="line line-mid"></span>
+                              <span class="line line-bottom"></span>
+                         </button>
+                        <!-- mobile menu -->
+                        <div class="flex-col bg-darkViolet text-white p-6 items-center gap-4 rounded-lg mx-auto absolute top-24 w-[95%] h-80 left-0 right-0 hidden">
+                              <a class="text-xl" href="#">Features</a>
+                              <a class="text-xl" href="#">Pricing</a>
+                              <a class="text-xl" href="#">Resources</a>
+                              <div class="flex flex-col border-t-2 w-full pt-4 gap-3 justify-evenly h-full">
+                                    <button type="button">Login</button>
+                                    <button type="button" class="w-full py-3 text-center rounded-full bg-cyan">Sign Up</button>
+                              </div>
+                        </div>
+                  </div>
+            </nav>
+
+
+
+            <script>
+                  let btn = document.querySelector(".menu")
+                  btn.addEventListener("click" , ()=>{
+                        btn.classList.toggle("open")
+                  })
+            </script>
+      </body>
 </html>

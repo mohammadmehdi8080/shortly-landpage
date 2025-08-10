@@ -2,18 +2,48 @@
 @tailwind components;
 @tailwind utilities;
 
-.wrapper{
-      @apply max-w-7xl mx-auto text-center px-10 py-16;
-}
-.section-title{
-      @apply my-16 text-4xl font-bold text-darkGrayishBlue
-}
-.section-caption{
-      @apply text-2xl max-w-3xl mx-auto text-grayishBlue
+.menu {
+      width: 30px;
+      height: 20px;
+      position: relative;
 }
 
-#hero{
-      background-image: url("../public/images/bg-header-desktop.png");
-      background-repeat: no-repeat;
-      background-size: cover;
+.line {
+      position: absolute;
+      width: 100%;
+      display: inline-block;
+      height: 3px;
+      transition: all 200ms ease-in-out;
+      border-radius: 10px;
+      background-color: #9c9aa6;
+}
+
+.line-top {
+      top: 0;
+      left: 0;
+}
+
+.line-mid {
+      top: 40%;
+      left: 0;
+}
+
+.line-bottom {
+      bottom: 0;
+      left: 0;
+}
+
+.menu.open .line-mid {
+      display: none;
+}
+
+.menu.open .line-top {
+      transform: translate(0, 8px) rotate(45deg);
+}
+
+.menu.open .line-bottom {
+      transform: translate(0, -8px) rotate(-45deg);
+}
+.menu.open ~ div {
+      display: flex;
 }
