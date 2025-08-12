@@ -22,7 +22,7 @@ module.exports = {
                         veryDarkViolet: 'hsl(260, 8%, 14%) ',
                   },
                   fontFamily: {
-                        sans: ["cursive"]
+                        sans: ["Nunito-Medium"]
                   }
             },
 

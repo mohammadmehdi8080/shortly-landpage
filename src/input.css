@@ -2,6 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+
+@font-face {
+    font-family: 'Nunito-Medium';
+    src: url('../public/fonts/Nunito-Medium.ttf') format('true-type'),   
+}
+
 .menu {
       width: 30px;
       height: 20px;
@@ -46,4 +52,9 @@
 }
 .menu.open ~ div {
       display: flex;
+}
+#cta{
+    background-image: url("../public/images/bg-boost-desktop.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
 }
